@@ -1,0 +1,3 @@
+Member,Model,Dataset_Split,Label_Accuracy,Exact_Subset_Acc,Precision,Recall,Micro_F1
+Ahmad,decision_tree,Public 20% Test,0.8978,0.4231,0.6799,0.6527,0.666
+Ahmad,decision_tree,Combined Private CSV,0.7414,0.0025,0.4885,0.2001,0.2839

@@ -1,0 +1,2 @@
+Scenario,Member,Model,Label_Accuracy,Exact_Subset_Accuracy,Precision,Recall,Micro_F1
+Scenario 2: Private Only (80/20),Ahmad,Decision Tree,0.9827,0.8511,0.9627,0.9675,0.9651
